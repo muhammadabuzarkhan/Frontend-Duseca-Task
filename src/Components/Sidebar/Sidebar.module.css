@@ -1,0 +1,51 @@
+/* src/components/Sidebar.module.css */
+.sidebar {
+  width: 240px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.logo {
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.nav a {
+  text-decoration: none;
+  color: #555;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+.active {
+  background: #e6f3ff;
+  color: #007bff;
+}
+.footer {
+  margin-top: auto;
+}
+.toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.profile img {
+  border-radius: 50%;
+}
+
+.userEmail{
+  display: flex;
+  gap: 10px;
+  align-self: center;
+}
