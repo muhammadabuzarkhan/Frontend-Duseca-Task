@@ -7,7 +7,7 @@ import styles from "./style.module.css";
 const PostPage = () => {
   return (
     <div className={styles.page}>
-      <Sidebar />
+      {/* <Sidebar /> */}
       <main className={styles.content}>
         <AddPostForm />
       </main>

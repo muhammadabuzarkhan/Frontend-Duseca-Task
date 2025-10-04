@@ -7,7 +7,7 @@ import Analytics from "../../Components/Analytics/Analytics";
 const AnalyticsPage = () => {
   return (
     <div className={styles.page}>
-      <Sidebar />
+      {/* <Sidebar /> */}
       <main className={styles.content}>
         <Analytics />
       </main>

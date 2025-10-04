@@ -59,9 +59,80 @@
   justify-content: space-between;
   margin-top: 1.2rem;
   font-size: 0.85rem;
-  color: #6b7280;
+  color: #85a9f2;
+  position: relative;
 }
 
 .chart {
   margin-top: 1rem;
+}
+
+.progressBarContainer {
+  background-color: #f3f4f6;
+  border-radius: 10px;
+  height: 8px;
+  margin: 0.5rem 0 1rem;
+  overflow: hidden;
+}
+
+.progressBar {
+  background: linear-gradient(90deg, #0ea5e9, #3b82f6);
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 0.8s ease-in-out;
+}
+
+/* ---- TOP STATS ---- */
+.statsContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.statCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+}
+
+.iconBox {
+  background: #e6f3ff;
+  padding: 0.75rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statIcon {
+  width: 24px;
+  height: 24px;
+  color: #007bff;
+}
+
+.statLabel {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
 }

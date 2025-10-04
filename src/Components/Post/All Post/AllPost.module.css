@@ -5,7 +5,7 @@
   color: #111827;
   min-height: 100vh;
   margin-left: 280px;
-  width: 85%;
+  width: 90%;
 
 }
 
@@ -76,11 +76,13 @@
   padding: 1rem;
   font-size: 0.95rem;
   width: 90px;
+  text-align: left;
 }
 
 .table tbody tr {
   border-bottom: 1px solid #f1f5f9;
   transition: background 0.2s ease;
+
 }
 
 .table tbody tr:hover {
@@ -273,4 +275,49 @@
     font-weight: 600;
     color: #374151;
   }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 12px 0;
+  background: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.pagination button {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 14px;
+  color: #374151;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pageBtn {
+  min-width: 36px;
+}
+
+.activePage {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+  font-weight: bold;
 }

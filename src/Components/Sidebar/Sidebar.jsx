@@ -1,7 +1,14 @@
 // src/components/Sidebar.jsx
 import React from "react";
 import { NavLink } from "react-router-dom";
-import { FaUserCircle, FaEnvelope } from "react-icons/fa"; // ✅ new icons
+import {
+  Home,
+  FilePlus,
+  FileText,
+  BarChart3,
+  User,
+  Mail,
+} from "lucide-react"; // ✅ modern, clean icons
 import styles from "./Sidebar.module.css";
 
 const Sidebar = () => {
@@ -10,43 +17,54 @@ const Sidebar = () => {
       <h2 className={styles.logo}>Bloggr</h2>
 
       <nav className={styles.nav}>
-        <NavLink 
-          to="/" 
-          className={({ isActive }) => (isActive ? styles.active : "")}
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            `${styles.navItem} ${isActive ? styles.active : ""}`
+          }
         >
-          🏠 Dashboard
+          <Home className={styles.icon} />
+          <span>Dashboard</span>
         </NavLink>
 
-        <NavLink 
-          to="/post" 
-          className={({ isActive }) => (isActive ? styles.active : "")}
+        <NavLink
+          to="/post"
+          className={({ isActive }) =>
+            `${styles.navItem} ${isActive ? styles.active : ""}`
+          }
         >
-          ➕ Add Post
+          <FilePlus className={styles.icon} />
+          <span>Add Post</span>
         </NavLink>
 
-        <NavLink 
-          to="/allpost" 
-          className={({ isActive }) => (isActive ? styles.active : "")}
+        <NavLink
+          to="/allpost"
+          className={({ isActive }) =>
+            `${styles.navItem} ${isActive ? styles.active : ""}`
+          }
         >
-          📄 Posts
+          <FileText className={styles.icon} />
+          <span>Posts</span>
         </NavLink>
 
-        <NavLink 
-          to="/analytics" 
-          className={({ isActive }) => (isActive ? styles.active : "")}
+        <NavLink
+          to="/analytics"
+          className={({ isActive }) =>
+            `${styles.navItem} ${isActive ? styles.active : ""}`
+          }
         >
-          📊 Analytics
+          <BarChart3 className={styles.icon} />
+          <span>Analytics</span>
         </NavLink>
       </nav>
 
       <div className={styles.footer}>
         <div className={styles.profile}>
+          <User className={styles.profileIcon} />
           <div>
-            <p className={styles.userName}>
-              <FaUserCircle className={styles.icon} /> John Doe
-            </p>
+            <p className={styles.userName}>John Doe</p>
             <small className={styles.userEmail}>
-              <FaEnvelope className={styles.icon} /> johndoe@example.com
+              <Mail className={styles.mailIcon} /> johndoe@example.com
             </small>
           </div>
         </div>

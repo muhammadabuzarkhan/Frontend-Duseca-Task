@@ -7,7 +7,7 @@ import styles from "../style.module.css";
 const AllPost = () => {
   return (
     <div className={styles.page}>
-      <Sidebar />
+      {/* <Sidebar /> */}
       <main className={styles.content}>
         <AllPosts />
       </main>

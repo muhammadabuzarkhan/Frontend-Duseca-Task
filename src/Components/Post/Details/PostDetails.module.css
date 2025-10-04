@@ -4,7 +4,7 @@
   grid-template-columns: 2fr 1fr;   /* left wider for post, right smaller for comments */
   gap: 2rem;
   min-width: 1100px;
-  /* background: #ffffff; */
+  background: #ffffff;
   border-radius: 12px;
   padding: 2rem;
   font-family: "Segoe UI", sans-serif;
@@ -40,6 +40,7 @@
   color: #1e40af;
   background: none;
   border: none;
+  outline: none;
 
 }
 

@@ -7,7 +7,7 @@ import Dashboard from "../../Components/Dashboard/Dashboard";
 const DashboardPage = () => {
   return (
     <div className={styles.page}>
-      <Sidebar />
+      {/* <Sidebar /> */}
       <main className={styles.content}>
         <Dashboard/>
       </main>
