@@ -26,7 +26,7 @@ export default function Dashboard() {
       <div className={styles.cards}>
         {/* Card 1 - Posts Per Day */}
         <div className={styles.card}>
-          <h3 className={styles.cardTitle}>Posts Per Day</h3>
+          <h3 className={styles.cardTitle}>Daily Posts</h3>
           <p className={styles.value}>{postsPerDay.today}</p>
           <p className={styles.sub}>
             Last 7 Days{" "}

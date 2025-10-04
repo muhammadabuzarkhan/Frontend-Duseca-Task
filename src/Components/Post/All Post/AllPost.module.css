@@ -4,7 +4,9 @@
   padding: 1.5rem;
   color: #111827;
   min-height: 100vh;
-  max-width: 950px;
+  margin-left: 280px;
+  width: 85%;
+
 }
 
 /* Header */
@@ -73,6 +75,7 @@
 .table td {
   padding: 1rem;
   font-size: 0.95rem;
+  width: 90px;
 }
 
 .table tbody tr {

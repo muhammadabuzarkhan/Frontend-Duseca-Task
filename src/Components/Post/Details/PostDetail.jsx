@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { usePost, useComments, useAddComment } from "../../../api/hooks/usePost";
 import styles from "./PostDetails.module.css";
+import image from '../../../assets/blog.jpg'
 
 const PostDetails = () => {
   const { id } = useParams();
@@ -32,6 +33,8 @@ const PostDetails = () => {
           ← Back
         </button>
 
+
+      <img src={image} alt="" />
         <h1>{post.title}</h1>
         <p className={styles.meta}>
           By <strong>{post.author}</strong> on{" "}

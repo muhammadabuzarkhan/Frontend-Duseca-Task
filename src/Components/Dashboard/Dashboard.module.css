@@ -1,7 +1,9 @@
 .dashboard {
-  background: #f9fbfd;
+  /* background: #f9fbfd; */
   min-height: 100vh;
   padding: 1rem;
+  margin-left: 280px;
+  width: 85%;
   font-family: sans-serif;
 }
 

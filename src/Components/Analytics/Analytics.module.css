@@ -1,5 +1,8 @@
 .page {
   display: flex;
+  margin-left: 280px;
+  width: 100%;
+
 }
 
 .content {

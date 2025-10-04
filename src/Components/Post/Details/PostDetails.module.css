@@ -1,24 +1,22 @@
 /* Main container with 2-column layout */
 .container {
-  margin: 2rem auto;
   display: grid;
   grid-template-columns: 2fr 1fr;   /* left wider for post, right smaller for comments */
   gap: 2rem;
   min-width: 1100px;
-  width: 100%;
   /* background: #ffffff; */
   border-radius: 12px;
   padding: 2rem;
   font-family: "Segoe UI", sans-serif;
   text-align: left;
+  margin-top: 0;
 }
 
 /* Left: Post content */
 .postContent {
   display: flex;
   flex-direction: column;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  padding: 1rem;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.08); */
   border-radius: 20px;
 }
 
@@ -72,8 +70,9 @@ h1 {
 .commentsSection {
   border-left: 1px solid #e5e7eb;
   padding-left: 1.5rem;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.08); */
   padding: 1rem;
+  border-radius: 20px;
 }
 
 /* Comments heading */
@@ -124,6 +123,7 @@ h3 {
   flex-direction: column;
   gap: 1rem;
   width: 100%;
+  position: relative;
 }
 
 .commentForm input,
